@@ -155,3 +155,71 @@ body{
     from{ transform: scale(0.8); }
     to{ transform: scale(1); }
 }
+
+/* ------------------------- RESPONSIVE DESIGN ------------------------- */
+
+/* Tablets & small laptops */
+@media (max-width: 1024px) {
+    .container {
+        width: 70vw;
+        height: 75vh;
+    }
+
+    .score {
+        font-size: 2.5vw;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        width: 95vw;
+        height: 85vh;
+        border-radius: 12px;
+    }
+
+    .score {
+        height: 14%;
+        font-size: 4.5vw;
+    }
+
+    .gameSection {
+        height: 86%;
+        grid-template: repeat(25, 1fr) / repeat(25, 1fr);
+    }
+
+    .snake {
+        border-radius: 3px;
+    }
+
+    .food {
+        animation: pulseFood 0.8s infinite alternate ease-in-out;
+    }
+
+    #toast {
+        font-size: 16px;
+        padding: 10px 18px;
+        bottom: 20px;
+    }
+}
+
+/* Very small phones (Galaxy Fold, iPhone Mini) */
+@media (max-width: 400px) {
+    .container {
+        width: 100vw;
+        height: 90vh;
+    }
+
+    .score {
+        font-size: 5vw;
+    }
+
+    #toast {
+        font-size: 14px;
+        padding: 8px 15px;
+    }
+}
